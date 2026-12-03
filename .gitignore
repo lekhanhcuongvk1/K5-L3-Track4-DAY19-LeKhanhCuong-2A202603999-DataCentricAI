@@ -14,3 +14,9 @@ submission.zip
 *.pt
 .ipynb_checkpoints/
 .DS_Store
+
+# Local working copies and downloadable packages
+/lab_day19_student_1.ipynb
+/lab_day19_student_2.ipynb
+/submission_hoan_thien.zip
+/Day19_LeKhanhCuong_2A202603999.zip
